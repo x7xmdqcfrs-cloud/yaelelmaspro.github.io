@@ -1,0 +1,116 @@
+/* Estilos Generales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9; /* Fondo muy claro */
+    color: #333; /* Texto oscuro */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%23e9e9ee"/><path d="M 0 50 L 50 100 L 100 50 L 50 0 Z" fill="none" stroke="%23d0d0d5" stroke-width="1"/></svg>'); /* Fondo sutil de patrón */
+}
+
+/* Contenedor principal */
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 90%;
+}
+
+/* Títulos y texto */
+h1 {
+    color: #4CAF50; /* Verde rancho */
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+h1 strong {
+    font-weight: 900;
+}
+
+.slogan {
+    color: #666;
+    font-style: italic;
+    margin-bottom: 30px;
+    font-size: 1.1em;
+}
+
+h2 {
+    color: #8BC34A; /* Verde más claro */
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* Enlaces de Redes Sociales */
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Espacio entre botones */
+}
+
+.link {
+    text-decoration: none;
+    color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.link i {
+    margin-right: 10px;
+    font-size: 1.2em;
+}
+
+/* Colores de las Redes Sociales */
+.facebook {
+    background-color: #3b5998;
+}
+
+.instagram {
+    background-color: #E1306C;
+}
+
+.whatsapp {
+    background-color: #25D366;
+}
+
+.email {
+    background-color: #FF9800; /* Naranja para el correo */
+}
+
+/* Efecto hover */
+.link:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Nota final */
+.note {
+    margin-top: 30px;
+    font-size: 0.9em;
+    color: #999;
+}
+
+/* Media Query para hacerlo responsivo en móviles */
+@media (max-width: 600px) {
+    .container {
+        padding: 30px 20px;
+        margin: 20px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+}
